@@ -1,0 +1,5 @@
+PASS executable desktop JAR 7ed864a9cab5582e9bb49f80a69b9265900080aea3e60aab369e7aa4b8c928d0
+Real desktop native starter response: 🌟 The capital of France is Paris.
+57 desktop vault, inference and loopback integration assertions passed.
+28 desktop UI-to-vault and native-model assertions passed (headless Swing interaction).
+PASS desktop distribution ZIP bfee53120e9a931d3d1d8b03cdbfe06dcd03b76eacb8ebc2ac1cbef0316a443e

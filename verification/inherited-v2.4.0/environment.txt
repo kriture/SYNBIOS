@@ -1,0 +1,1 @@
+Android SDK search: no android.jar or apksigner found. Download attempt: curl (6) Could not resolve host dl.google.com.

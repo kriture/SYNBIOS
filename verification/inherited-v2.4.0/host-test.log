@@ -1,0 +1,64 @@
+=== AnimaRulesTest
+7 ANIMA assertions passed
+=== ArchiveTest
+23 ARCHIVE and EDEN assertions passed
+=== AvatarStateTest
+5 avatar state assertions passed
+=== AwakeningTest
+14 AWAKENING assertions passed (restart outcomes use synthetic cases)
+=== CapabilitiesTest
+7 capability assertions passed
+=== CognitionTest
+16 COGNITION assertions passed
+=== ContextRulesTest
+5 context and recovery assertions passed
+=== CortexRuntimeTest
+BLOCKED: native worker/model fixtures unavailable
+=== DelegationTest
+8 delegation assertions passed
+=== EvidenceRulesTest
+4 evidence assertions passed
+=== IdentityRulesTest
+4 identity assertions passed
+=== LearningTest
+25 LEARNING assertions passed
+=== MemoryRulesTest
+4 memory assertions passed
+=== MnemosyneTest
+29 MNEMOSYNE assertions passed
+=== ModelInstallTest
+11 model installation assertions passed
+=== ModuleRulesTest
+6 module assertions passed
+=== NexusTest
+8 NEXUS assertions passed
+=== PortableVaultTest
+6 portable vault assertions passed
+=== ReasoningTest
+8 reasoning and transition assertions passed
+=== RecallTest
+64 RECALL assertions passed (host lookup, ranking and reporting rules)
+=== ReflectionTest
+14 reply feedback assertions passed
+=== ReleaseRulesTest
+4 release integrity assertions passed
+=== ResearchRulesTest
+7 research assertions passed
+=== ResonanceTest
+42 RESONANCE assertions passed (speech state and range rules only)
+=== SettlementTest
+16 settlement, avatar and Worlds migration assertions passed
+=== SharingTest
+7 sharing assertions passed
+=== StabilityTest
+6 stability assertions passed
+=== StarterTest
+BLOCKED: native worker/model fixtures unavailable
+=== StreamRulesTest
+5 streamed preview assertions passed
+=== SynapseTest
+15 SYNAPSE assertions passed (includes fault-injected retry rules)
+=== TimingRulesTest
+6 timing assertions passed
+=== TransportTest
+9 worker pipe assertions passed (simulated failures and UTF-8, no inference)

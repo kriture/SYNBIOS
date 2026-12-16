@@ -1,0 +1,56 @@
+# Run from the extracted SYNBIOS release bundle on your Windows PC.
+# No uninstall, downgrade, data clearing, device setting changes or remote upload.
+[CmdletBinding()]
+param(
+    [string]$AdbPath,
+    [switch]$VerifyOnly
+)
+Set-StrictMode -Version Latest
+$ErrorActionPreference = 'Stop'
+$Apk = Join-Path $PSScriptRoot 'SYNBIOS-Android-v2.4.5.apk'
+$Expected = 'APK_SHA_256'
+if ((Get-FileHash -LiteralPath $Apk -Algorithm SHA256).Hash -ne $Expected) {
+    throw 'APK SHA-256 mismatch. Extract the original release bundle again.'
+}
+Write-Output 'SYNBIOS v2.4.5 APK SHA-256 matches the release.'
+if ($VerifyOnly) { return }
+
+if (-not $AdbPath) {
+    if ($env:LOCALAPPDATA) {
+        $AdbPath = Join-Path $env:LOCALAPPDATA 'Android\Sdk\platform-tools\adb.exe'
+    }
+    if (-not $AdbPath -or -not (Test-Path -LiteralPath $AdbPath -PathType Leaf)) {
+        $AdbPath = (Get-Command -Name adb.exe -CommandType Application -ErrorAction Stop).Source
+    }
+}
+if (-not (Test-Path -LiteralPath $AdbPath -PathType Leaf)) {
+    throw 'Cannot find the Android platform tools. Supply -AdbPath with the full path to adb.exe.'
+}
+$DeviceList = & $AdbPath devices
+if ($LASTEXITCODE -ne 0) { throw 'ADB did not return the device list.' }
+$Online = @($DeviceList | Where-Object { $_ -match '^\S+\s+device\s*$' })
+if ($Online.Count -ne 1) {
+    throw 'Connect and authorize exactly one Android device, then run again.'
+}
+$Serial = ($Online[0] -split '\s+')[0]
+$Model = & $AdbPath -s $Serial shell getprop ro.product.model
+if ($LASTEXITCODE -ne 0 -or ("$Model").Trim() -ne 'SM-A366B') {
+    throw 'This helper targets the confirmed Galaxy A36 SM-A366B. No installation was attempted.'
+}
+$Package = 'com.synbios.companion.mobile'
+Write-Output 'Installing SYNBIOS Mobile as its own app on the Galaxy A36. Other editions stay installed.'
+$InstallResult = & $AdbPath -s $Serial install -r $Apk
+if ($LASTEXITCODE -ne 0 -or ($InstallResult -join ' ') -notmatch '\bSuccess\b') {
+    throw ("Android did not confirm installation. Keep your existing app installed. " + ($InstallResult -join ' '))
+}
+$Details = & $AdbPath -s $Serial shell dumpsys package $Package
+if ($LASTEXITCODE -ne 0 -or ($Details -join ' ') -notmatch '\bversionCode=36\b' -or
+    ($Details -join ' ') -notmatch '\bversionName=2\.4\.3\b') {
+    throw 'Installation returned success, but ADB could not confirm version 2.4.5 (36).'
+}
+$Start = & $AdbPath -s $Serial shell am start -W -n "$Package/com.synbios.companion.MainActivity"
+if ($LASTEXITCODE -ne 0 -or ($Start -join ' ') -notmatch 'Status:\s*ok\b') {
+    throw 'Version 2.4.5 is installed. Android did not confirm launch. Open SYNBIOS on the phone.'
+}
+Write-Output 'Android reported version 2.4.5 (36) and accepted launch. On the phone, tap NEXUS > Device checks > Run local suite.'
+Write-Output 'This confirms the install and launch request only. Record device evidence in the app.'

@@ -1,0 +1,68 @@
+Generating 2,048 bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 7 days
+	for: CN=SYNBIOS Disposable Emulator Test
+Certificate stored in file </tmp/tmp.4pFbhkiIsx/test.der>
+TEST ONLY. Use this build only on a disposable emulator.
+/workspace/scratch/440417bca3d6/deps/ecj-3.38.0.jar: OK
+/workspace/scratch/440417bca3d6/deps/stories260K.gguf: OK
+/workspace/scratch/440417bca3d6/deps/b6500.tar.gz: OK
+/workspace/scratch/440417bca3d6/deps/starter.gguf: OK
+/workspace/scratch/440417bca3d6/deps/starter.gguf: OK
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=SYNBIOS Disposable Emulator Test
+Signer #1 certificate SHA-256 digest: 50bbdedd1204309ddf0b0a56593bd09ab9e6956b61a1e983accbcd3f18de4105
+Signer #1 certificate SHA-1 digest: 2c10d16423b8241b964e76bd490c759e0b1ec2be
+Signer #1 certificate MD5 digest: 02f3a707e5fdf78569459c7fd03951b3
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 1eb9d86606362102b79fee62686cc71e9483bf156afc17fbfb05917ed2d13cf2
+Signer #1 public key SHA-1 digest: f76caa07c24904869ffce98d723f336d3b091d50
+Signer #1 public key MD5 digest: bf712a8bc69e76b882544fd070841807
+Verifying alignment of build/SYNBIOS-Android-v2.4.3.apk (4)...
+      49 AndroidManifest.xml (OK - compressed)
+    1171 res/drawable/icon.xml (OK - compressed)
+    1615 res/raw/notices.txt (OK - compressed)
+    7545 res/raw/vectors.bin (OK - compressed)
+ 2262080 res/xml/data_extraction_rules.xml (OK - compressed)
+ 2262460 resources.arsc (OK)
+ 2283169 classes.dex (OK - compressed)
+ 2424420 lib/arm64-v8a/libsynbios_cortex.so (OK - compressed)
+ 3814169 lib/arm64-v8a/libsynbios_llama.so (OK - compressed)
+ 5455272 lib/x86_64/libsynbios_cortex.so (OK - compressed)
+ 6867352 lib/x86_64/libsynbios_llama.so (OK - compressed)
+ 8605584 assets/starter.gguf (OK)
+114060066 META-INF/LOCALTES.SF (OK - compressed)
+114060858 META-INF/LOCALTES.RSA (OK - compressed)
+114061968 META-INF/MANIFEST.MF (OK - compressed)
+Verification succesful
+PASS APK v2 and v3 signatures
+PASS Expected signer 50bbdedd1204309ddf0b0a56593bd09ab9e6956b61a1e983accbcd3f18de4105
+PASS APK alignment
+PASS Package and version com.synbios.companion.mobile 2.4.3 (34)
+PASS API 26 through target 35
+PASS Launchable release activity
+PASS Only INTERNET and optional owner-granted overlay requested
+PASS Intact ZIP, distinct members and compiled DEX
+PASS Only the pinned model asset and no signing files or host tests
+PASS Bundled SmolLM2 model digest
+PASS GloVe 50k vocabulary digest
+PASS Model license and data notices
+PASS lib/arm64-v8a/libsynbios_cortex.so identical to source payload
+PASS arm64-v8a cortex ELF LOAD alignment at least 16 KiB
+PASS lib/arm64-v8a/libsynbios_llama.so identical to source payload
+PASS arm64-v8a llama ELF LOAD alignment at least 16 KiB
+PASS lib/x86_64/libsynbios_cortex.so identical to source payload
+PASS x86_64 cortex ELF LOAD alignment at least 16 KiB
+PASS lib/x86_64/libsynbios_llama.so identical to source payload
+PASS x86_64 llama ELF LOAD alignment at least 16 KiB
+APK SHA-256 3ca83b96ce36d68897e7561a6f9e3c276aebdc1ee3b4c1655fc75a0e8dea7e48
+java/com/synbios/companion/FloatingCompanion.java:89: Error: Custom view `CompanionView` has setOnTouchListener called on it but does not override performClick [ClickableViewAccessibility]
+            face.setOnTouchListener(new View.OnTouchListener(){
+            ^
+1 errors, 0 warnings

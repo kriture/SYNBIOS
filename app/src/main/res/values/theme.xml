@@ -1,0 +1,9 @@
+<resources>
+    <style name="Synbios" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#080C18</item>
+        <item name="android:statusBarColor">#080C18</item>
+        <item name="android:navigationBarColor">#080C18</item>
+        <item name="android:colorAccent">#B599FF</item>
+        <item name="android:colorControlActivated">#B599FF</item>
+    </style>
+</resources>

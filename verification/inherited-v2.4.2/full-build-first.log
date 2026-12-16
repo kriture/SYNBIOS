@@ -1,0 +1,68 @@
+Generating 2,048 bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 7 days
+	for: CN=SYNBIOS Disposable Emulator Test
+Certificate stored in file </tmp/tmp.Hl0g4H9MfW/test.der>
+TEST ONLY. Use this build only on a disposable emulator.
+/workspace/scratch/440417bca3d6/deps/ecj-3.38.0.jar: OK
+/workspace/scratch/440417bca3d6/deps/stories260K.gguf: OK
+/workspace/scratch/440417bca3d6/deps/b6500.tar.gz: OK
+/workspace/scratch/440417bca3d6/deps/starter.gguf: OK
+/workspace/scratch/440417bca3d6/deps/starter.gguf: OK
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=SYNBIOS Disposable Emulator Test
+Signer #1 certificate SHA-256 digest: 74309c965c33335f5a19b1f456b01b33bedaba43112695bf6a723f0f593ee90b
+Signer #1 certificate SHA-1 digest: b5f3d26cd9e8e99338070ce0a06c9c4c54a60522
+Signer #1 certificate MD5 digest: b1d06d19215bcd678ab0eba5d288180f
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 459cbb3898720d1b5401bd102cb96958f76bdb1ec6755fefd13db29984ef1d4b
+Signer #1 public key SHA-1 digest: 92d43d39a1db4394ca41f9367fbf19de4cd0a74c
+Signer #1 public key MD5 digest: 69c99aa035a1f4126af33ac82b3c9fcc
+Verifying alignment of build/SYNBIOS-Android-v2.4.2.apk (4)...
+      49 AndroidManifest.xml (OK - compressed)
+    1128 res/drawable/icon.xml (OK - compressed)
+    1572 res/raw/notices.txt (OK - compressed)
+    7502 res/raw/vectors.bin (OK - compressed)
+ 2262037 res/xml/data_extraction_rules.xml (OK - compressed)
+ 2262416 resources.arsc (OK)
+ 2282429 classes.dex (OK - compressed)
+ 2420364 lib/arm64-v8a/libsynbios_cortex.so (OK - compressed)
+ 3810113 lib/arm64-v8a/libsynbios_llama.so (OK - compressed)
+ 5451216 lib/x86_64/libsynbios_cortex.so (OK - compressed)
+ 6863296 lib/x86_64/libsynbios_llama.so (OK - compressed)
+ 8601528 assets/starter.gguf (OK)
+114056010 META-INF/LOCALTES.SF (OK - compressed)
+114056802 META-INF/LOCALTES.RSA (OK - compressed)
+114057912 META-INF/MANIFEST.MF (OK - compressed)
+Verification succesful
+PASS APK v2 and v3 signatures
+PASS Expected signer 74309c965c33335f5a19b1f456b01b33bedaba43112695bf6a723f0f593ee90b
+PASS APK alignment
+PASS Package and version com.synbios.companion.mobile 2.4.2 (33)
+PASS API 26 through target 35
+PASS Launchable release activity
+PASS Only INTERNET requested
+PASS Intact ZIP, distinct members and compiled DEX
+PASS Only the pinned model asset and no signing files or host tests
+PASS Bundled SmolLM2 model digest
+PASS GloVe 50k vocabulary digest
+PASS Model license and data notices
+PASS lib/arm64-v8a/libsynbios_cortex.so identical to source payload
+PASS arm64-v8a cortex ELF LOAD alignment at least 16 KiB
+PASS lib/arm64-v8a/libsynbios_llama.so identical to source payload
+PASS arm64-v8a llama ELF LOAD alignment at least 16 KiB
+PASS lib/x86_64/libsynbios_cortex.so identical to source payload
+PASS x86_64 cortex ELF LOAD alignment at least 16 KiB
+PASS lib/x86_64/libsynbios_llama.so identical to source payload
+PASS x86_64 llama ELF LOAD alignment at least 16 KiB
+APK SHA-256 444ab6185d4fc0d93f8129de39b4ab49af80f78bf643d4c3a480781d0502194b
+java/com/synbios/companion/MainActivity.java:1007: Error: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+  CheckBox depth=new CheckBox(this);depth.setText("Live 3D avatar and familiar");panel.addView(depth);
+                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1 errors, 0 warnings

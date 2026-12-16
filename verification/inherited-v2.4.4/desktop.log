@@ -1,0 +1,5 @@
+PASS executable desktop JAR 66e65c3a673d2e09b61181ac0c8e99e898bf09d44a783b19432b0389379a46c6
+Real desktop native starter response: Bonjour, KRi 😄
+51 desktop vault, inference and loopback integration assertions passed.
+21 desktop UI-to-vault and native-model assertions passed (headless Swing interaction).
+PASS desktop distribution ZIP 3498bbde150947b88c53cc69224d01e4cc057ba2b66487cc1c2f279720a953f7

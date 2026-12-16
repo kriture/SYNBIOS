@@ -1,0 +1,127 @@
+Generating 2,048 bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 7 days
+	for: CN=SYNBIOS Disposable Emulator Test
+Certificate stored in file </tmp/tmp.VJbFDvNyrP/test.der>
+TEST ONLY. Use this build only on a disposable emulator.
+/workspace/scratch/440417bca3d6/SYNBIOS/../deps/ecj-3.38.0.jar: OK
+/workspace/scratch/440417bca3d6/SYNBIOS/../deps/stories260K.gguf: OK
+/workspace/scratch/440417bca3d6/SYNBIOS/../deps/b6500.tar.gz: OK
+/workspace/scratch/440417bca3d6/SYNBIOS/../deps/starter.gguf: OK
+/workspace/scratch/440417bca3d6/SYNBIOS/../deps/starter.gguf: OK
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=SYNBIOS Disposable Emulator Test
+Signer #1 certificate SHA-256 digest: 022a89033eef6ca425927f43125b4cffe1b67af45e72002e6a8c2f56702c9392
+Signer #1 certificate SHA-1 digest: 1165b46488506b220f6e8a404f47793277868a73
+Signer #1 certificate MD5 digest: 64168e4b80a6accfb1d9e75396614862
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 4726c68c0f47b4a6edf2952161a1b5c39eefaebfb73c91ac7db6899fd0e0694d
+Signer #1 public key SHA-1 digest: 0d869750d8ce580bbfb23c1ba05095d27a4e7658
+Signer #1 public key MD5 digest: 571cc7cf4b38ca08f0bb06f654255745
+Verifying alignment of build/SYNBIOS-Android-v2.4.5.apk (4)...
+      49 AndroidManifest.xml (OK - compressed)
+    1170 res/drawable/icon.xml (OK - compressed)
+    1614 res/raw/notices.txt (OK - compressed)
+    7544 res/raw/vectors.bin (OK - compressed)
+ 2262079 res/xml/data_extraction_rules.xml (OK - compressed)
+ 2262460 resources.arsc (OK)
+ 2285061 classes.dex (OK - compressed)
+ 2441861 lib/arm64-v8a/libsynbios_cortex.so (OK - compressed)
+ 3831610 lib/arm64-v8a/libsynbios_llama.so (OK - compressed)
+ 5472713 lib/x86_64/libsynbios_cortex.so (OK - compressed)
+ 6884793 lib/x86_64/libsynbios_llama.so (OK - compressed)
+ 8623028 assets/starter.gguf (OK)
+114077510 META-INF/LOCALTES.SF (OK - compressed)
+114078301 META-INF/LOCALTES.RSA (OK - compressed)
+114079411 META-INF/MANIFEST.MF (OK - compressed)
+Verification succesful
+PASS APK v2 and v3 signatures
+PASS Expected signer 022a89033eef6ca425927f43125b4cffe1b67af45e72002e6a8c2f56702c9392
+PASS APK alignment
+PASS Package and version com.synbios.companion.mobile 2.4.5 (36)
+PASS API 26 through target 35
+PASS Launchable release activity
+PASS Only INTERNET and optional owner-granted overlay requested
+PASS Intact ZIP, distinct members and compiled DEX
+PASS Only the pinned model asset and no signing files or host tests
+PASS Bundled SmolLM2 model digest
+PASS GloVe 50k vocabulary digest
+PASS Model license and data notices
+PASS lib/arm64-v8a/libsynbios_cortex.so identical to source payload
+PASS arm64-v8a cortex ELF LOAD alignment at least 16 KiB
+PASS lib/arm64-v8a/libsynbios_llama.so identical to source payload
+PASS arm64-v8a llama ELF LOAD alignment at least 16 KiB
+PASS lib/x86_64/libsynbios_cortex.so identical to source payload
+PASS x86_64 cortex ELF LOAD alignment at least 16 KiB
+PASS lib/x86_64/libsynbios_llama.so identical to source payload
+PASS x86_64 llama ELF LOAD alignment at least 16 KiB
+APK SHA-256 accb18082ff9210991eed0a28cd606184ef89474ed1b7d48d861b1e6386cd1da
+No issues found.
+/workspace/scratch/440417bca3d6/SYNBIOS/../deps/stories260K.gguf: OK
+tests/lib/android-json.jar: OK
+7 ANIMA assertions passed
+33 ARCHIVE and EDEN assertions passed
+36 custom mesh parser, validation, isolation, rendered pixels and archive assertions passed.
+5 avatar state assertions passed
+Host integration (Linux test model):
+PASS LOCAL output • COLD • request 1 • 32 in / 24 out • 24 pieces • acquire/load 13 ms • ready to first piece 1 ms • worker total 21 ms
+  SHA-256 2 ms • total including hash 24 ms
+PASS imported model SHA-256 270cba1bd5109f42d03350f60406024560464db173c0e387d91f0426d3bd256d (1185376 bytes)
+PASS LOCAL output • WARM • request 2 • 32 in / 24 out • 24 pieces • acquire/load 0 ms • ready to first piece 1 ms • worker total 10 ms
+  SHA-256 1 ms • total including hash 12 ms
+PASS same loaded worker • requests 1 and 2
+PASS injected cancellation after first decoded output
+PASS LOCAL output • COLD • request 1 • 32 in / 12 out • 12 pieces • acquire/load 3 ms • ready to first piece 5 ms • worker total 12 ms
+  SHA-256 1 ms • total including hash 13 ms
+PASS fresh worker after cancellation
+
+23 AWAKENING assertions passed (restart outcomes use synthetic cases)
+7 capability assertions passed
+44 CIVITAS strict schema, migration, authenticated loopback and cancellation assertions passed.
+16 COGNITION assertions passed
+5 context and recovery assertions passed
+Linux host GGUF SHA-256 270cba1bd5109f42d03350f60406024560464db173c0e387d91f0426d3bd256d
+Real inference on host, same PID: COLD • request 1 • 5 in / 24 out • 24 pieces • acquire/load 19 ms • ready to first piece 1 ms • worker total 27 ms / WARM • request 2 • 6 in / 18 out • 18 pieces • acquire/load 0 ms • ready to first piece 1 ms • worker total 6 ms
+13 CORTEX assertions passed (real Linux worker, host fixture only)
+8 delegation assertions passed
+21 depth rasterizer and identity profile assertions passed
+4 evidence assertions passed
+4 identity assertions passed
+25 LEARNING assertions passed
+4 memory assertions passed
+29 MNEMOSYNE assertions passed
+11 model installation assertions passed
+6 module assertions passed
+8 NEXUS assertions passed
+15 owner-gated overlay policy assertions passed
+6 portable vault assertions passed
+8 reasoning and transition assertions passed
+64 RECALL assertions passed (host lookup, ranking and reporting rules)
+14 reply feedback assertions passed
+4 release integrity assertions passed
+7 research assertions passed
+42 RESONANCE assertions passed (speech state and range rules only)
+16 settlement, avatar and Worlds migration assertions passed
+7 sharing assertions passed
+6 stability assertions passed
+SmolLM2 real host response: The capital of France is Paris. Paris is a city with a rich history and culture, known for its iconic landmarks like the Eiffel Tower, Louvre Museum
+7 bundled model assertions passed
+5 streamed preview assertions passed
+Real GGUF oversized history reduced and retried with latest message
+16 SYNAPSE assertions passed (includes fault-injected retry rules)
+6 timing assertions passed
+9 worker pipe assertions passed (simulated failures and UTF-8, no inference)
+All 36 host suites passed.
+/workspace/scratch/440417bca3d6/SYNBIOS/../deps/stories260K.gguf: OK
+PASS executable desktop JAR 7cb43e23612f69eccdea5da7f607cc8e1d51c8f63f9d8f4b2c88d2920a50afec
+Real desktop native starter response: Bienvenue à l'Arménatre de Paris.
+57 desktop vault, inference and loopback integration assertions passed.
+28 desktop UI-to-vault and native-model assertions passed (headless Swing interaction).
+PASS desktop distribution ZIP 146ea598899453f2bfbb40a6c92d290034dd0a0d018d76c27614b878e8fef1b4
+Built the separate instrumentation APK. Device runs require an emulator.

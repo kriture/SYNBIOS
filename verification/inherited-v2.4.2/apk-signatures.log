@@ -1,0 +1,10 @@
+build/SYNBIOS-Android-v2.4.2.apk
+Signer #1 certificate DN: CN=SYNBIOS Disposable Emulator Test
+Signer #1 certificate SHA-256 digest: b7ce21e6c7e29ae44e0bdfc8c2af6673db524935f8f2bda6aa976b7fd9c4f51d
+Signer #1 certificate SHA-1 digest: a60a6ff8f9f65fc38b706b83d5fac0d786ffd882
+Signer #1 certificate MD5 digest: 1970d6c3a82280b6e031789fd54dba59
+build/instrumentation/test.apk
+Signer #1 certificate DN: CN=SYNBIOS Disposable Emulator Test
+Signer #1 certificate SHA-256 digest: b7ce21e6c7e29ae44e0bdfc8c2af6673db524935f8f2bda6aa976b7fd9c4f51d
+Signer #1 certificate SHA-1 digest: a60a6ff8f9f65fc38b706b83d5fac0d786ffd882
+Signer #1 certificate MD5 digest: 1970d6c3a82280b6e031789fd54dba59

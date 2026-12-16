@@ -1,0 +1,16 @@
+[   419.356] _XSERVTransSocketOpenCOTSServer: Unable to open socket for local
+[   419.356] _XSERVTransOpen: transport open failed for local/35c769cd5a45:98
+[   419.356] _XSERVTransMakeAllCOTSServerListeners: failed to open listener for local
+[   419.356] _XSERVTransSocketOpenCOTSServer: Unable to open socket for unix
+[   419.356] _XSERVTransOpen: transport open failed for unix/35c769cd5a45:98
+[   419.356] _XSERVTransMakeAllCOTSServerListeners: failed to open listener for unix
+[   419.356] (EE) 
+Fatal server error:
+[   419.356] (EE) Cannot establish any listening sockets - Make sure an X server isn't already running(EE) 
+[   419.356] (EE) 
+Please consult the The X.Org Foundation support 
+	 at http://wiki.x.org
+ for help. 
+[   419.356] (EE) Please also check the log file at "/workspace/scratch/440417bca3d6/logs/243/xorg-retry.log" for additional information.
+[   419.356] (EE) 
+[   419.356] (EE) Server terminated with error (1). Closing log file.

@@ -1,0 +1,67 @@
+PASS dependency ecj-3.38.0.jar
+PASS dependency stories260K.gguf
+PASS dependency starter.gguf
+Generating 2,048 bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 7 days
+	for: CN=SYNBIOS Disposable Emulator Test
+Certificate stored in file </tmp/synbios-sign-vgs2t7i7/cert.der>
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=SYNBIOS Disposable Emulator Test
+Signer #1 certificate SHA-256 digest: 49cb55c2ffb7e2ebcff21c0da5e79f37bf6aa7b0d6f9ce530d9abfcd4863c0fc
+Signer #1 certificate SHA-1 digest: d51f4f9f39a657f8d620c35b2bbdee6fa8ba59bc
+Signer #1 certificate MD5 digest: bdc2fdfa5a5e259d3b7681e1dad83224
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: b4eaba2fca2f0c49fbf8baf35ef9034e9f71e97c3b741f38d7aab15aec671020
+Signer #1 public key SHA-1 digest: ef3999f33fb8d2df437fd353ef32af01cbb758ba
+Signer #1 public key MD5 digest: 89ad682e72d8cb05c1db3d70dabf0774
+PASS APK v2 and v3 signatures
+PASS Expected signer 49cb55c2ffb7e2ebcff21c0da5e79f37bf6aa7b0d6f9ce530d9abfcd4863c0fc
+PASS APK alignment
+PASS Package and version com.synbios.companion.mobile 2.4.5 (36)
+PASS API 26 through target 35
+PASS Launchable release activity
+PASS Only INTERNET and optional owner-granted overlay requested
+PASS Intact ZIP, distinct members and compiled DEX
+PASS Only the pinned model asset and no signing files or host tests
+PASS Bundled SmolLM2 model digest
+PASS GloVe 50k vocabulary digest
+PASS Model license and data notices
+PASS lib/arm64-v8a/libsynbios_cortex.so identical to source payload
+PASS arm64-v8a cortex ELF LOAD alignment at least 16 KiB
+PASS lib/arm64-v8a/libsynbios_llama.so identical to source payload
+PASS arm64-v8a llama ELF LOAD alignment at least 16 KiB
+PASS lib/x86_64/libsynbios_cortex.so identical to source payload
+PASS x86_64 cortex ELF LOAD alignment at least 16 KiB
+PASS lib/x86_64/libsynbios_llama.so identical to source payload
+PASS x86_64 llama ELF LOAD alignment at least 16 KiB
+APK SHA-256 74a5fcb5b597652535f0db9c0236c2fa8fb6577de8462ff9b716951600eb0fac
+No issues found.
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=SYNBIOS Disposable Emulator Test
+Signer #1 certificate SHA-256 digest: 49cb55c2ffb7e2ebcff21c0da5e79f37bf6aa7b0d6f9ce530d9abfcd4863c0fc
+Signer #1 certificate SHA-1 digest: d51f4f9f39a657f8d620c35b2bbdee6fa8ba59bc
+Signer #1 certificate MD5 digest: bdc2fdfa5a5e259d3b7681e1dad83224
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: b4eaba2fca2f0c49fbf8baf35ef9034e9f71e97c3b741f38d7aab15aec671020
+Signer #1 public key SHA-1 digest: ef3999f33fb8d2df437fd353ef32af01cbb758ba
+Signer #1 public key MD5 digest: 89ad682e72d8cb05c1db3d70dabf0774
+74a5fcb5b597652535f0db9c0236c2fa8fb6577de8462ff9b716951600eb0fac /workspace/scratch/440417bca3d6/SYNBIOS/build/portable/app/SYNBIOS-Android-v2.4.5.apk
+af26a318fb76cd537ef2c0a62616220ddf76bb4ab89582051741d61bccd07af4 /workspace/scratch/440417bca3d6/SYNBIOS/build/portable/instrumentation/test.apk
+a69ecb171bea9d40de22744c85220b4a4ea12f5a25ce7976d67f2c88c9195334 /workspace/scratch/440417bca3d6/SYNBIOS/build/portable/lint.txt
+PASS portable packaging and lint. Host and device suites are separate.
+TEST ONLY — disposable signer; do not overwrite an existing Mobile installation.

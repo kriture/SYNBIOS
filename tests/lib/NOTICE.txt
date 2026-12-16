@@ -1,0 +1,4 @@
+Android JSON for host tests only. The app uses org.json from Android.
+com.vaadin.external.google:android-json:0.0.20131108.vaadin1
+https://repo.maven.apache.org/maven2/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/
+Android Open Source Project • Apache License 2.0. See APACHE-2.0.txt.
